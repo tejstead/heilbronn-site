@@ -1,5 +1,5 @@
 {
-  "ref": "Configuration found by Astra 6.2 Max, November 2026",
+  "ref": "Ryzen numerical search, seed 10549295265171683700, trial 6330, local from elite",
   "credit": "Henri Roeck, November 2026",
-  "note": "Candidate square configuration found using Astra 6.2 Max; coordinates and minimum triangle area independently checked by exhaustive triangle enumeration."
+  "note": "Found by successive linear programming with point-set search moves in the unit square."
 }
