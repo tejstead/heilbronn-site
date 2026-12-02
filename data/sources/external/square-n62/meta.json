@@ -1,5 +1,5 @@
 {
- "ref": "Computational search (discovery lab), github.com/NERD-NEH007/heilbronn-discovery-lab",
- "credit": "Ethan Hendren, November 2026",
- "note": "New configuration from computational search; coordinates converged to the exact tie system and truncated toward zero to 30 decimals."
+  "ref": "Ryzen numerical search, seed 6973365103157459081, trial 31066, exchange from elite",
+  "credit": "Henri Roeck, November 2026",
+  "note": "Found by successive linear programming with point-set search moves in the unit square."
 }
