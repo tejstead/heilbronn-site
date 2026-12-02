@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, November 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, November 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero."
+ "ref": "Search code written by Claude (Anthropic, Opus 5.5), run on a local GPU: batched soft-min ascent with a trimmed objective, basin hopping, point insertion, affine refit, exact SLSQP polish. Seeded from the n=72 configuration of PR #281 (Henri Roeck / Astra 6.2) and neighbouring sizes.",
+ "credit": "Marino Kühne, November 2026",
+ "note": "Found with Claude by local search and laddering from the PR #281 configurations; improves the PR #281 value for n=72."
 }

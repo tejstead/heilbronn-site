@@ -1,5 +1,5 @@
 {
- "ref": "Computational search (discovery lab), github.com/NERD-NEH007/heilbronn-discovery-lab",
- "credit": "Ethan Hendren, November 2026",
- "note": "New configuration from computational search; coordinates converged to the exact tie system and truncated toward zero to 30 decimals."
+ "ref": "Search code written by Claude (Anthropic, Opus 5.5), run on a local GPU: batched soft-min ascent with a trimmed objective, basin hopping, point insertion, affine refit, exact SLSQP polish. Seeded from our n=61 configuration plus one point and from the n=62 configuration of PR #281.",
+ "credit": "Marino Kühne, November 2026",
+ "note": "Found with Claude: our n=61 configuration (0.0015307192) plus one point, then local search; improves the n=62 configuration of PR #281 (0.0014553701)."
 }
