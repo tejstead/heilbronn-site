@@ -496,8 +496,8 @@
   "convex/9": "hendren-2026-convex9",
   "convex/10": "hendren-2026-convex10",
   "convex/11": "hendren-2026-convex11",
-  "square/9": "vu-le-2026-lean-square9",
-  "convex/12": "chappell-2026-convex12"
+  "convex/12": "chappell-2026-convex12",
+  "square/9": "vu-le-2026-lean-square9"
  },
  "numerical": {
   "square/9": "sudermann-merx-2026-square",
