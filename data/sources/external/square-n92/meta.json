@@ -1,5 +1,5 @@
 {
- "ref": "Heilbronn-Qwen-Lab paired CPU-vs-GPU campaign 2026-12-07 (Intel Arc B580 dense screen + CPU local search, 8 workers/arm); winner arm p6-n92, seed 97492, 20 min.",
- "credit": "Henri Roeck, December 2026",
- "note": "Beats the current main by 0.9779%; every record survived at least one follow-up confirmation arm without improvement. Exact-verified with the lab verifier (rational arithmetic, all triples)."
+ "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
+ "credit": "Nathan Sudermann-Merx, December 2026",
+ "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero."
 }
