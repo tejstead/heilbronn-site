@@ -279,6 +279,22 @@
    "id": "10.5281/zenodo.22091169",
    "url": "https://doi.org/10.5281/zenodo.22091169",
    "title": "H. Yang, Heilbronn's triangle problem in the disk: a certified n = 14 construction, with a census for 7 ≤ n ≤ 16, Zenodo (August 2026)"
+  },
+  "chappell-2026-heilbronn": {
+   "kind": "doi",
+   "id": "10.5281/zenodo.25134829",
+   "url": "https://doi.org/10.5281/zenodo.25134829",
+   "title": "R. Chappell, Optimal Heilbronn configurations, Zenodo (December 2026)"
+  },
+  "chappell-2026-convex12": {
+   "kind": "web",
+   "url": "https://zenodo.org/records/25134829/files/convex.pdf",
+   "title": "R. Chappell, The sharp Heilbronn bound for twelve points in a convex body (PDF, December 2026)"
+  },
+  "chappell-2026-convex12-replay": {
+   "kind": "web",
+   "url": "https://github.com/rhyschappell/heilbronn-convex-12/tree/8bd8bd3a5b60c618c0e8dc2d86bb169b54f5b712",
+   "title": "R. Chappell, Exact certificates and replay code for twelve points in a convex body (December 2026)"
   }
  },
  "by_config": {
@@ -459,6 +475,11 @@
   "convex/11": [
    "hendren-2026-convex11",
    "hendren-2026-convex11-data"
+  ],
+  "convex/12": [
+   "chappell-2026-heilbronn",
+   "chappell-2026-convex12",
+   "chappell-2026-convex12-replay"
   ]
  },
  "proofs": {
@@ -482,6 +503,7 @@
   "convex/9": "hendren-2026-convex9",
   "convex/10": "hendren-2026-convex10",
   "convex/11": "hendren-2026-convex11",
+  "convex/12": "chappell-2026-heilbronn",
   "square/9": "vu-le-2026-lean-square9"
  },
  "numerical": {

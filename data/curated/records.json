@@ -1017,7 +1017,10 @@
    "name": "David Cantrell",
    "date": "June 2007"
   },
-  "proved": null,
+  "proved": {
+   "name": "Rhys Chappell",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": "3-fold dihedral symmetry",
   "notes": []
