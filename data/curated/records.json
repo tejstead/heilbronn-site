@@ -1378,11 +1378,14 @@
   "lower_bound": false,
   "exact_text": null,
   "found": null,
-  "proved": null,
+  "proved": {
+   "name": "Ethan Hendren",
+   "date": "November 2026"
+  },
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "The inscribed regular pentagon, listed by Friedman without proof. Optimal as a direct corollary of Gronchi and Longinetti's ear bound (2008) and the maximal-area inscribed pentagon, as noted by Hendren (2026); no published statement with proof is known."
+   "The inscribed regular pentagon, listed by Friedman without proof. Optimality is a short corollary of Gronchi and Longinetti's ear bound (2008) and the maximal-area inscribed pentagon, written out by Hendren in his eight-point paper (2026), who makes no first-proof claim. The convex constant (5 − √5)/10 is also machine-checked in this site's Lean 4 project."
   ]
  },
  "circle/6": {
@@ -1390,11 +1393,14 @@
   "lower_bound": false,
   "exact_text": null,
   "found": null,
-  "proved": null,
+  "proved": {
+   "name": "Ethan Hendren",
+   "date": "November 2026"
+  },
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "The inscribed regular hexagon, listed by Friedman without proof. Hendren (2026) derives optimality from Dress, Yang and Zeng's six-point bound (1995, as quoted by Yang and Zeng) and the maximal-area hexagon; no published statement with proof is known."
+   "The inscribed regular hexagon, listed by Friedman without proof. Optimality is a short corollary of Dress, Yang and Zeng's six-point bound 1/6 for convex bodies (1995) and the maximal-area inscribed hexagon, written out by Hendren (2026), who makes no first-proof claim. The bound 1/6 is also machine-checked in this site's Lean 4 project."
   ]
  },
  "circle/7": {
@@ -1402,11 +1408,14 @@
   "lower_bound": true,
   "exact_text": null,
   "found": null,
-  "proved": null,
+  "proved": {
+   "name": "Ethan Hendren",
+   "date": "November 2026"
+  },
   "trivial": false,
   "symmetry": null,
   "notes": [
-   "The inscribed regular heptagon, listed by Friedman without proof. Optimal as a corollary of Gronchi and Longinetti (2008, Thm. 4.1), Yang and Zeng's bound 1/9 (1995) and the maximal inscribed polygon, as noted by Hendren (2026), who makes no first-proof claim."
+   "The inscribed regular heptagon, listed by Friedman without proof. Optimality is a short corollary written out by Hendren (2026), who makes no first-proof claim. A seven-vertex hull is covered by Gronchi and Longinetti (2008, Thm. 4.1). A smaller hull is covered by Yang and Zeng's seven-point bound 1/9 for convex bodies (1995) and the maximal-area inscribed hexagon. The bound 1/9 is also machine-checked in this site's Lean 4 project."
   ]
  },
  "circle/8": {

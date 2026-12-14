@@ -462,5 +462,23 @@
    "date": "2026-12-12",
    "text": "David Cantrell's June 2007 configuration is optimal at 2/51 and unique up to affine maps. Computer-assisted proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
   }
+ ],
+ "circle/5": [
+  {
+   "date": "2026-12-14",
+   "text": "marked proven. Optimality follows from Gronchi and Longinetti's ear bound (2008) and the maximal-area inscribed pentagon, a corollary written out by Ethan Hendren (November 2026). A literature search found no earlier published proof."
+  }
+ ],
+ "circle/6": [
+  {
+   "date": "2026-12-14",
+   "text": "marked proven. Optimality follows from Dress, Yang and Zeng's six-point bound for convex bodies (1995) and the maximal-area inscribed hexagon, a corollary written out by Ethan Hendren (November 2026). A literature search found no earlier published proof."
+  }
+ ],
+ "circle/7": [
+  {
+   "date": "2026-12-14",
+   "text": "marked proven. Optimality follows from Gronchi and Longinetti (2008) and Yang and Zeng's seven-point bound for convex bodies (1995), a corollary written out by Ethan Hendren (November 2026). A literature search found no earlier published proof. Zeng and Chen (CASC 2019) may recall the disk cases, but its text was not checked."
+  }
  ]
 }

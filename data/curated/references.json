@@ -349,6 +349,18 @@
    "kind": "web",
    "url": "https://github.com/rhyschappell/heilbronn-convex-12/tree/8bd8bd3a5b60c618c0e8dc2d86bb169b54f5b712",
    "title": "R. Chappell, Exact certificates and replay code for twelve points in a convex body (December 2026)"
+  },
+  "gronchi-longinetti-2008": {
+   "kind": "doi",
+   "id": "10.1007/s00454-007-9010-5",
+   "url": "https://doi.org/10.1007/s00454-007-9010-5",
+   "title": "P. Gronchi, M. Longinetti, Affinely regular polygons as extremals of area functionals, Discrete Comput. Geom. 39 (2008) 273–297"
+  },
+  "hendren-2026-small": {
+   "kind": "doi",
+   "id": "10.5281/zenodo.24704001",
+   "url": "https://doi.org/10.5281/zenodo.24704001",
+   "title": "E. Hendren, Small Heilbronn values across containers: bounds, configurations and equality, Zenodo (December 2026)"
   }
  },
  "by_config": {
@@ -484,18 +496,28 @@
   "circle/5": [
    "friedman-circles",
    "mathworld-heilbronn",
-   "hendren-2026-disk8"
+   "hendren-2026-disk8",
+   "gronchi-longinetti-2008",
+   "hendren-2026-small",
+   "stead-2026-lean-convex"
   ],
   "circle/6": [
    "friedman-circles",
    "mathworld-heilbronn",
-   "hendren-2026-disk8"
+   "hendren-2026-disk8",
+   "dress-yang-zeng-1995",
+   "hendren-2026-small",
+   "stead-2026-lean-convex"
   ],
   "circle/7": [
    "friedman-circles",
    "mathworld-heilbronn",
    "hendren-2026-disk8",
-   "yang-2026-disk"
+   "yang-2026-disk",
+   "gronchi-longinetti-2008",
+   "yang-zeng-1995-convex7",
+   "hendren-2026-small",
+   "stead-2026-lean-convex"
   ],
   "circle/8": [
    "friedman-circles",
@@ -605,7 +627,10 @@
   "convex/10": "hendren-2026-convex10",
   "convex/11": "hendren-2026-convex11",
   "convex/12": "chappell-2026-heilbronn",
-  "square/9": "vu-le-2026-lean-square9"
+  "square/9": "vu-le-2026-lean-square9",
+  "circle/5": "hendren-2026-disk8",
+  "circle/6": "hendren-2026-disk8",
+  "circle/7": "hendren-2026-disk8"
  },
  "numerical": {
   "square/9": "sudermann-merx-2026-square",
