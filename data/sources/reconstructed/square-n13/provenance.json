@@ -1,6 +1,6 @@
 {
  "ref": "heilbronn-site reconstruct/reconstruct.py",
- "note": "in-basin tightening of Peter Karpov's configuration (published at inversed.ru/Ascension, score 0.0270192722391139); same arrangement, fully converged coordinates",
+ "note": "in-basin tightening of Peter Karpov's configuration (published at inversed.ru/Ascension, score 0.0270192722391139); same arrangement, fully converged coordinates. Coordinates refined to 40 decimals by this site (December 2026): high-precision Newton solve of the tie system, truncated toward zero; same arrangement and tie structure.",
  "date": "2026-08-20",
  "method": "gentle in-basin tightening of the published float64 coordinates (spiralulam)",
  "detected_symmetry": "Not symmetric",

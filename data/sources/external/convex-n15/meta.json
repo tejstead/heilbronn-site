@@ -1,5 +1,5 @@
 {
  "ref": "this site's search campaign claims/02-record-convex-n15",
  "credit": "Tej Stead, July 2026",
- "note": "this site's own search campaign (companion repository); dual-verified upstream, see verify_output.json"
+ "note": "this site's own search campaign (companion repository); dual-verified upstream, see verify_output.json. Coordinates refined to 40 decimals by this site (December 2026): high-precision Newton solve of the tie system, truncated toward zero; same arrangement and tie structure."
 }

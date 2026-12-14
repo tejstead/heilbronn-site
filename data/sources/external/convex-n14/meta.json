@@ -1,5 +1,5 @@
 {
  "ref": "spiralulam heilbronn_square/csearch pipeline, ruin-and-recreate sweep 2026-08-26",
  "credit": "Nathan Sudermann-Merx, August 2026",
- "note": "a structurally different configuration from the AlphaEvolve one, not a re-polish of it: the pairwise distance spectra differ by up to 3.3 per cent after affine normalisation, yet the values agree to seven digits"
+ "note": "a structurally different configuration from the AlphaEvolve one, not a re-polish of it: the pairwise distance spectra differ by up to 3.3 per cent after affine normalisation, yet the values agree to seven digits. Coordinates refined to 40 decimals by this site (December 2026): high-precision Newton solve of the tie system with optimality (KKT) conditions, truncated toward zero; same arrangement and tie structure."
 }

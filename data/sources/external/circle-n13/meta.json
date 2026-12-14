@@ -1,5 +1,5 @@
 {
  "ref": "this site's search campaign, December 2026: circle campaign (search/fastheil.py disk polish)",
  "credit": "Tej Stead, December 2026",
- "note": "This site's search, December 2026: an independent rediscovery of Hanyu Yang's configuration (August 2026), not a new record. Coordinates are the double-precision optimum, truncated toward zero."
+ "note": "This site's search, December 2026: an independent rediscovery of Hanyu Yang's configuration (August 2026), not a new record. Coordinates refined to 40 decimals by this site (December 2026): high-precision Newton solve of the tie system with optimality (KKT) conditions, truncated toward zero; same arrangement and tie structure."
 }

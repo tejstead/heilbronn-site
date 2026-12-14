@@ -126,7 +126,10 @@
    "name": "Michael Goldberg",
    "date": "1972"
   },
-  "proved": null,
+  "proved": {
+   "name": "Tomás Correia",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": "Horizontally symmetric",
   "notes": []

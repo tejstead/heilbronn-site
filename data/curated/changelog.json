@@ -145,6 +145,10 @@
  ],
  "square/11": [
   {
+   "date": "2026-12-06",
+   "text": "Computer-assisted proof by Tomás Correia that 1/27 is optimal for eleven points in the unit square: an affine boundary reduction and an exact box cover. The author discloses AI assistance (OpenAI Codex). The proof has had independent machine review, part of it is formalized in Lean 4, and human review is pending."
+  },
+  {
    "date": "2026-12-12",
    "text": "The configuration found by Michael Goldberg is the unique maximizer up to square symmetries. Tomás Correia previously proved the sharp bound of 1/27. Uniqueness proof by Rhys Chappell, who acknowledges Astra 6.3. OpenAI Codex developed the argument and exact replay code. Independent review is pending."
   }

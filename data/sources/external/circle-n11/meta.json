@@ -1,5 +1,5 @@
 {
  "ref": "this site's search campaign, December 2026: search/attack.py circle (basin hopping with trust-region SLP polish)",
  "credit": "Tej Stead, December 2026",
- "note": "This site's search, December 2026: an independent rediscovery of David Cantrell's configuration (August 2006). An earlier note here claimed a 3.8% improvement; that compared against MathWorld's erroneous value 0.0349419…. Coordinates are the double-precision optimum, truncated toward zero."
+ "note": "This site's search, December 2026: an independent rediscovery of David Cantrell's configuration (August 2006). An earlier note here claimed a 3.8% improvement; that compared against MathWorld's erroneous value 0.0349419…. Coordinates refined to 40 decimals by this site (December 2026): high-precision Newton solve of the tie system with optimality (KKT) conditions, truncated toward zero; same arrangement and tie structure."
 }
