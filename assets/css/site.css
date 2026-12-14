@@ -9,6 +9,7 @@
   --card: #ffffff;
   --accent: #b33c1a;
   --accent-soft: #f8e8e2;
+  --on-accent: #ffffff;
   --code-bg: #f3f1ec;
   --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: ui-monospace, "SF Mono", Menlo, monospace;
@@ -22,6 +23,7 @@
     --card: #1e1e24;
     --accent: #ef7d54;
     --accent-soft: #35231d;
+    --on-accent: #16161a;
     --code-bg: #24242b;
   }
 }
@@ -168,7 +170,7 @@ h1 .badge { vertical-align: .35em; margin-left: .5rem; }
 }
 .chip[data-cc]:not(.chip-all) { border-color: var(--chip); box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--chip) 30%, transparent); }
 .chip:hover, .chip[aria-pressed="true"] { background: var(--chip, var(--accent)); color: #fff; border-color: var(--chip, var(--accent)); }
-.chip-all:hover, .chip-all[aria-pressed="true"], .sym-chip:hover, .sym-chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); }
+.chip-all:hover, .chip-all[aria-pressed="true"], .sym-chip:hover, .sym-chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 
 /* Family viewer (slider over a proven family of optima) */
 .family-controls {
@@ -234,7 +236,7 @@ thead th { font-family: var(--sans); font-size: .78rem; text-transform: uppercas
 .verifier-input { width: 100%; min-height: 14rem; font-family: var(--mono); font-size: .85rem; background: var(--code-bg); color: var(--fg); border: 1px solid var(--line); border-radius: 8px; padding: .7rem; }
 .verifier-row { display: flex; gap: .7rem; align-items: center; flex-wrap: wrap; margin: .8rem 0; }
 .verifier-row select, .verifier-row button { font: inherit; font-family: var(--sans); padding: .3em .8em; border-radius: 6px; border: 1px solid var(--line); background: var(--card); color: var(--fg); cursor: pointer; }
-.verifier-row button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.verifier-row button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
 .verifier-out { background: var(--code-bg); border-radius: 8px; padding: .8rem; font-family: var(--mono); font-size: .82rem; white-space: pre-wrap; overflow-wrap: anywhere; }
 .verdict { font-size: 1rem; padding: .6rem .9rem; border-radius: 8px; margin: .8rem 0; }
 .verdict-ok { background: #e0f0e3; color: #1e6b34; }
@@ -261,3 +263,20 @@ thead th { font-family: var(--sans); font-size: .78rem; text-transform: uppercas
 .tesseract-controls { display: flex; align-items: center; gap: 0.6rem; margin-top: 0.5rem; }
 .tesseract-controls .primary { flex-shrink: 0; min-width: 4.5rem; }
 .tesseract-controls input[type="range"] { flex: 1; height: 6px; accent-color: var(--accent); }
+
+/* Charts: on narrow screens keep text legible and scroll sideways instead of shrinking. */
+@media (max-width: 700px) {
+  figure.chart { overflow-x: auto; }
+  figure.chart svg { min-width: 640px; }
+  figure.chart figcaption { position: sticky; left: 0; max-width: calc(100vw - 2.4rem); }
+}
+/* Wide tables: fade edges hint that the table scrolls. */
+.table-scroll {
+  background:
+    linear-gradient(to right, var(--bg) 30%, transparent) left / 40px 100%,
+    linear-gradient(to left, var(--bg) 30%, transparent) right / 40px 100%,
+    radial-gradient(farthest-side at 0 50%, rgba(0,0,0,.18), transparent) left / 12px 100%,
+    radial-gradient(farthest-side at 100% 50%, rgba(0,0,0,.18), transparent) right / 12px 100%;
+  background-repeat: no-repeat;
+  background-attachment: local, local, scroll, scroll;
+}

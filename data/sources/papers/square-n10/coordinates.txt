@@ -1,5 +1,5 @@
 # Heilbronn square n=10 — exact configuration from arXiv:2603.11107
-# Comellas-Yebra closed form (appendix)
+# Comellas–Yebra closed form (appendix)
 # exact value of these literals: 0.0465374195825417725616117681000
 0.157805568804305564655835692968	0
 0.747612632460630047142556610421	0

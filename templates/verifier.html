@@ -25,14 +25,15 @@ everything client-side; nothing is uploaded.</p></noscript>
   <button class="primary" id="verify">Verify</button>
   <button id="load-example">Load example</button>
 </div>
-<textarea id="input" class="verifier-input" spellcheck="false"
+<textarea id="input" class="verifier-input" spellcheck="false" aria-label="Coordinates, one point per line"
   placeholder="0.000000000000000&#9;0.916589578257652&#10;0.162954749142019&#9;0.673669001541504&#10;…"></textarea>
 
 <div id="verdict" hidden></div>
 <pre id="output" class="verifier-out" hidden></pre>
 
-<p class="dl-note">The JSON output matches the schema of the
-<code>verify_output.json</code> files under <code>data/sources/</code>.
+<p class="dl-note">The JSON output has the same fields as the site's Python exact
+verifier (<code>build/verify_exact.py</code> in the
+<a href="https://github.com/tejstead/heilbronn-site">source repository</a>).
 Comparison against this site's best known values uses <code>values.json</code>
 from the current build.</p>
 

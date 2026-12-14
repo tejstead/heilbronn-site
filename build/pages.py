@@ -4,6 +4,7 @@ One function per kind of page. Prose lives in templates/, the sentences
 derived from a configuration in describe.py, figures in svggen.py.
 """
 
+import re
 import dataclasses
 import functools
 import hashlib
@@ -90,6 +91,15 @@ class Site:
         self.cards.append((DIST / rel / "og.png",
                            (figure, heading, value, status, CARD_FOOTER)))
 
+
+
+def _long_poly(val):
+    """Degree of a minimal polynomial too long to show on a variant overview
+    (the entry page still shows it in full); None when it fits."""
+    poly = val.get("minimal_polynomial")
+    if not poly or len(poly) <= 150:
+        return None
+    return max((int(e) for e in re.findall(r"\*\*(\d+)", poly)), default=1)
 
 def publish_assets(docs):
     """Copy css/js into dist under content-hashed names, plus values.json
@@ -223,7 +233,8 @@ def variant_page(site, variant):
             "has_figure": bool(doc["points"]),
             "mathml": val.get("exact_mathml"),
             "exact_text": None if val.get("exact_mathml") else val.get("exact_display"),
-            "poly_mathml": None if val.get("exact_mathml") else val.get("poly_mathml"),
+            "poly_mathml": None if val.get("exact_mathml") or _long_poly(val) else val.get("poly_mathml"),
+            "poly_degree": _long_poly(val) if not val.get("exact_mathml") else None,
             "dec": ellipsized(best_decimal(doc)),
             "credit_lines": credit_lines,
             "symline": describe.symmetry_summary(doc, site.derived.get((variant, n))),

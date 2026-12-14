@@ -78,8 +78,8 @@ def provenance_html(doc):
     if src := doc.get("coordinates_source"):
         origin = COORDINATE_ORIGIN.get(src["kind"], src["kind"])
         if src["kind"] == "external" and (src.get("ref") or "").startswith("this site's search campaign"):
-            origin = "from this site's companion repository, re-verified here"
-        note = f" — {escape(src['note'])}" if src.get("note") else ""
+            origin = "from this site's own search campaign, re-verified here"
+        note = f" — {escape(src['note'].rstrip().rstrip('.'))}" if src.get("note") else ""
         lines.append(f"Coordinates {origin}: <code>{escape(src['ref'])}</code>{note}.")
     if v := doc.get("verify"):
         lines.append(f"Verified in exact arithmetic: all {v['triples_checked']} triples "
@@ -144,7 +144,7 @@ def class_rows(derived):
         "cc": 0 if single else i,
         "swatch": not single,
         "count": len(cls["triangles"]),
-        "sides": " · ".join(f"{s:.4f}" for s in cls["sides"]),
+        "sides": "\u00a0· ".join(f"{s:.4f}" for s in cls["sides"]),
         "tris": "  ".join("(" + ",".join(map(str, t)) + ")" for t in cls["triangles"][:12])
                 + ("  …" if len(cls["triangles"]) > 12 else ""),
     } for i, cls in enumerate(derived["classes"])]

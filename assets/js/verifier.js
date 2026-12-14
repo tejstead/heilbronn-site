@@ -238,12 +238,12 @@ if (typeof document !== "undefined" && document.getElementById("verify")) {
   $("load-example").addEventListener("click", () => {
     $("variant").value = "triangle";
     $("input").value = [
-      "# Heilbronn triangle n=5, A = 3 - 2*sqrt(2)  (Royce Peng)",
-      "0.292893218813452\t0.000000000000000",
-      "1.000000000000000\t0.000000000000000",
-      "0.000000000000000\t0.292893218813452",
-      "0.000000000000000\t1.000000000000000",
-      "0.292893218813452\t0.292893218813452",
+      "# Heilbronn triangle n=5, A = 3 - 2*sqrt(2)  (Royce Peng); coordinates truncated to 15 decimals",
+      "0\t0",
+      "0.585786437626904\t0",
+      "0\t1",
+      "0.585786437626904\t0.414213562373095",
+      "0.171572875253809\t0.414213562373095",
     ].join("\n");
   });
 
@@ -287,7 +287,9 @@ if (typeof document !== "undefined" && document.getElementById("verify")) {
           } else if (relDiff > -1e-9) {
             text += ` Matches this site's best known value.`;
           } else {
-            text += ` This site's best known value is ${rec.decimal.slice(0, 12)}… (${(-relDiff * 100).toPrecision(2)}% higher).`;
+            const pct = mine > 0 ? (best / mine - 1) * 100 : Infinity;
+            const pctText = pct < 1000 ? `${Number(pct.toPrecision(2))}% higher` : "far higher";
+            text += ` This site's best known value is ${rec.decimal.slice(0, 12)}… (${pctText}).`;
           }
         }
       } catch { /* comparison is best-effort */ }

@@ -9,9 +9,9 @@ value on hover.</p>
 
 <figure class="chart">{{ charts["values"] | safe }}
 <figcaption>Best known values fall roughly like n<sup>−2</sup> — the straight-line
-decay on the log scale. The three polygonal variants order as convex &gt; triangle ≥
-square for small n and converge as n grows; the circle, tabulated so far only for
-small n, runs alongside the square.</figcaption></figure>
+decay on the log scale. The convex variant is always highest; the square and the
+triangle stay close, with the square ahead for most n. The circle tracks the square
+for small n and moves toward the convex curve as n grows.</figcaption></figure>
 
 <figure class="chart">{{ charts["normalized"] | safe }}
 <figcaption>Plotting the normalized product n² · A(n) highlights the gap between
@@ -22,8 +22,8 @@ Meanwhile, the sharpest known upper bound, Δ<sub>n</sub> ≤ n<sup>−7/6 + o(1
 (Cohen, Pohoata, and Zakharov, 2025), leaves substantial room between logarithmic growth
 and polynomial decay. Within the range tabulated here (n ≤ {{ n_max.square }}), the normalized curve
 hovers in a stable band, demonstrating that asymptotic regimes remain distant at small n.
-Entries beyond n = 36 were all first found in November 2026 and have had far less search than
-the smaller sizes. Their mean n² · A(n), relative to the mean over n = 20…36, is
+Entries beyond n = 36 were all first found in November 2026 (December for the circle) and have
+had far less search than the smaller sizes. Their mean n² · A(n), relative to the mean over n = 20…36, is
 {% for v, rows in trend_gaps.items() %}{{ v }}
 {% for lo, hi, pct in rows %}{{ ("%+.1f"|format(pct)).replace("-", "−") }}% (n = {{ lo }}…{{ hi }}){{ ", " if not loop.last }}{% endfor %}{{ "; " if not loop.last else "." }}
 {% endfor %}Where a range sits well below the others, its entries are most likely further from

@@ -94,6 +94,12 @@ def chart(series, *, title, ylabel, logy=False, yticks, ytick_fmt=str,
     for i in range(1, len(labels)):
         if labels[i][2] - labels[i - 1][2] < 15:
             labels[i][2] = labels[i - 1][2] + 15
+    # Keep the stack above the x axis (its tick labels sit just below it).
+    floor = H - MB - 4
+    if labels and labels[-1][2] > floor:
+        labels[-1][2] = floor
+        for i in range(len(labels) - 1, 0, -1):
+            labels[i - 1][2] = min(labels[i - 1][2], labels[i][2] - 15)
     for name, lx, ly in labels:
         parts.append(f'<text class="lbl t-{name}" x="{_fmt(lx)}" '
                      f'y="{_fmt(ly)}">{name}</text>')
