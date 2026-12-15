@@ -1,5 +1,5 @@
 {
-  "ref": "Ryzen numerical search, seed 17141304503596105378, trial 3007, crop from n091/best.txt remove 83,84,85,91",
-  "credit": "Henri Roeck, November 2026",
-  "note": "Found by successive linear programming with point-set search moves in the unit square."
+ "ref": "Computational search (discovery lab), github.com/NERD-NEH007/heilbronn-discovery-lab",
+ "credit": "Ethan Hendren, December 2026",
+ "note": "New configuration from computational search, seeded from the square n=86 entry by Henri Roeck; coordinates truncated toward zero to 30 decimals."
 }
