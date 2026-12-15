@@ -259,6 +259,8 @@ def check_dir(dirpath, base=None):
                             "1e-9 of the coordinate value ✓ (minimality/irreducibility "
                             "not machine-checked)")
     cur = canonical_value(variant, n)
+    res["cmp"] = ("new" if cur is None else "improves" if value > cur
+                  else "equal" if value == cur else "below")
     if cur is None:
         res["relation"] = "no canonical entry to compare against"
     elif value > cur:
@@ -378,6 +380,8 @@ def main():
     ap.add_argument("dirs", nargs="*", help="submission directories to check")
     ap.add_argument("--base", help="git ref: check dirs changed since this ref")
     ap.add_argument("--out", help="also write the Markdown report to this file")
+    ap.add_argument("--json", help="also write machine-readable results here "
+                    "(read by the auto-merge workflow)")
     args = ap.parse_args()
 
     out_of_scope = []
@@ -391,6 +395,10 @@ def main():
     print(report)
     if args.out:
         pathlib.Path(args.out).write_text(report + "\n")
+    if args.json:
+        pathlib.Path(args.json).write_text(json.dumps([
+            {"dir": pathlib.Path(r["dir"]).name, "ok": r["ok"],
+             "cmp": r.get("cmp")} for r in results], indent=1) + "\n")
     sys.exit(0 if all(r["ok"] for r in results) else 1)
 
 

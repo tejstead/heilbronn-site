@@ -1,15 +1,23 @@
-# Merge-on-green for trusted submitters: when submission-verify succeeds on a
-# PR, this workflow merges it — but only if the author is listed in
-# .github/trusted-submitters.txt (read from main, never from the PR), the PR
-# only adds/modifies files under data/sources/external/, the PR head is still
-# exactly the verified commit, and the ci "test" check has also succeeded on
-# that commit. Everyone else's PR just waits for the maintainer.
+# Merge-on-green for coordinate submissions: when submission-verify succeeds
+# on a PR, this workflow merges it if the PR head is still exactly the verified
+# commit, the PR only adds/modifies files under data/sources/external/, and
+# the ci "test" check has also succeeded on that commit. Then:
+#
+# - authors listed in .github/trusted-submitters.txt (read from main, never
+#   from the PR) are merged on that basis alone — they may also edit meta.json,
+#   add lower-valued provenance directories, and add exact.json;
+# - anyone else is merged only if every changed directory touches nothing but
+#   coordinates.txt / meta.json and STRICTLY improves the current canonical
+#   value. This job re-checks that itself, with main's checker on the PR's
+#   data files, against main's canonical as of now. Anything else waits for
+#   the maintainer.
 #
 # This replaces GitHub's auto-merge feature deliberately: the merge is an
 # explicit act performed only after the required checks have actually
-# succeeded on the verified sha, so no branch-protection or bypass subtlety
-# can reorder it. Triggered by workflow_run, so it runs with write permission
-# from the workflow definition on main and never executes PR code.
+# succeeded on the verified sha. Triggered by workflow_run, so it runs with
+# write permission from the workflow definition on main and never executes
+# PR code (the PR contributes data files only, parsed by main's stdlib-only,
+# size-bounded checker).
 name: auto-merge
 
 on:
@@ -29,7 +37,7 @@ jobs:
       github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.event == 'pull_request'
     steps:
-      - uses: actions/checkout@v4  # main — the trusted list and nothing else
+      - uses: actions/checkout@v4  # main — trusted list, checker, canonical
 
       - name: Merge if trusted, submission-only, and all checks green
         env:
@@ -46,28 +54,54 @@ jobs:
                   --jq ".[] | select(.headRefOid == \"$SHA\") | .number")
           [ -n "$prs" ] || { echo "no open PR for $SHA"; exit 0; }
 
+          failed=0
           for pr in $prs; do
             author=$(gh pr view "$pr" --repo "$REPO" --json author -q .author.login)
-            if ! grep -vE '^\s*(#|$)' "$list" | grep -ixq -- "$author"; then
-              echo "PR #$pr: @$author not a trusted submitter — normal review"; continue
-            fi
+            trusted=""
+            grep -vE '^\s*(#|$)' "$list" | grep -ixq -- "$author" && trusted=1
             head=$(gh pr view "$pr" --repo "$REPO" --json headRefOid -q .headRefOid)
             if [ "$head" != "$SHA" ]; then
               echo "PR #$pr: head moved since verification — the new run will handle it"; continue
             fi
-            author_lc=$(printf '%s' "$author" | tr '[:upper:]' '[:lower:]')
-            bad=0
+            bad=0; paths=()
             while IFS= read -r line; do
               status=${line%% *}; path=${line#* }
               case "$status" in added|modified) ;; *) bad=1;; esac
-              case "$path" in
-                data/sources/external/*) ;;
-                *) bad=1;;
-              esac
+              if [ -n "$trusted" ]; then
+                case "$path" in data/sources/external/*) ;; *) bad=1;; esac
+              else
+                case "$path" in
+                  data/sources/external/*/coordinates.txt|data/sources/external/*/meta.json) ;;
+                  *) bad=1;;
+                esac
+                case "${path#data/sources/external/}" in */*/*) bad=1;; esac
+              fi
+              paths+=("$path")
             done < <(gh api "repos/$REPO/pulls/$pr/files" --paginate \
                        --jq '.[] | .status + " " + .filename')
-            if [ "$bad" = 1 ]; then
-              echo "PR #$pr: touches files outside the submission lane — normal review"; continue
+            if [ "$bad" = 1 ] || [ "${#paths[@]}" = 0 ]; then
+              echo "PR #$pr: touches files outside the automatic lane — maintainer review"; continue
+            fi
+
+            if [ -z "$trusted" ]; then
+              # Re-verify the PR's data with main's checker against main's
+              # canonical: every directory must be valid and a strict
+              # improvement (or fill an entry that has none).
+              # Each directory must ship both files, so an improvement can't
+              # silently keep the previous author's credit.
+              if printf '%s\n' "${paths[@]}" | cut -d/ -f1-4 | sort | uniq -c | awk '$1 != 2 {x=1} END {exit !x}'; then
+                echo "PR #$pr: each directory needs both coordinates.txt and meta.json — maintainer review"; continue
+              fi
+              rm -f res.json
+              git fetch -q --depth=1 origin "pull/$pr/head"
+              git checkout -q FETCH_HEAD -- "${paths[@]}"
+              mapfile -t dirs < <(printf '%s\n' "${paths[@]}" | cut -d/ -f1-4 | sort -u)
+              python3 scripts/check_submission.py --json res.json "${dirs[@]}" > /dev/null || true
+              git reset -q --hard HEAD; git clean -qfd data/sources/external
+              if ! python3 -c 'import json,sys; r=json.load(open("res.json")); sys.exit(0 if r and all(x["ok"] and x["cmp"] in ("improves","new") for x in r) else 1)'; then
+                echo "PR #$pr: @$author is not a trusted submitter and not every directory is a valid strict improvement — maintainer review"
+                cat res.json; continue
+              fi
             fi
 
             # ci must also be green on this exact commit (poll up to 10 min)
@@ -83,7 +117,13 @@ jobs:
             done
             [ -n "$ok" ] || continue
 
-            gh pr merge --squash "$pr" --repo "$REPO"
+            # GitHub's API fails transiently now and then (#515, #518), so retry.
+            merged=""
+            for attempt in 1 2 3 4 5; do
+              if gh pr merge --squash "$pr" --repo "$REPO"; then merged=1; break; fi
+              sleep $((attempt * 20))
+            done
+            [ -n "$merged" ] || { echo "::error::PR #$pr: merge failed after retries"; failed=1; continue; }
             echo "PR #$pr merged"
             # A merge by the Actions token emits no push event that triggers
             # workflows, and the publish-site cron is unreliable, so dispatch
@@ -91,3 +131,4 @@ jobs:
             # GITHUB_TOKEN no-retrigger rule).
             gh workflow run publish-site --repo "$REPO" || echo "::warning::publish-site dispatch failed; the cron will catch it"
           done
+          exit $failed

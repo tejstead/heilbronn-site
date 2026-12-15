@@ -29,3 +29,18 @@ def test_names_accepted(name):
                                   "hexagon-n10"])
 def test_names_refused(name):
     assert first_problem(name) != MISSING
+
+
+def test_json_output(tmp_path):
+    # The auto-merge workflow reads this file; keep its shape stable.
+    import json
+    import subprocess
+    import sys
+    out = tmp_path / "res.json"
+    d = check_submission.ROOT / "data/sources/external/square-n96"
+    subprocess.run([sys.executable, "scripts/check_submission.py", "--json",
+                    str(out), str(d)], cwd=check_submission.ROOT,
+                   capture_output=True, check=True)
+    [r] = json.loads(out.read_text())
+    assert r["dir"] == "square-n96" and r["ok"] is True
+    assert r["cmp"] in ("improves", "equal", "below", "new")

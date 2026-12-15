@@ -131,6 +131,12 @@ The value rules:
   An equal value is fine (editing `meta.json`, adding digits, adding
   `exact.json`). A lower one is refused and needs a reviewed PR.
 
+A PR merges automatically, with no human in the loop, when the checks pass
+and every directory it changes beats the current entry, changing both
+`coordinates.txt` and `meta.json` and nothing else. Other submissions,
+such as provenance-only directories, credit edits or `exact.json`, wait for
+a maintainer.
+
 Once the check passes and the PR is merged, the site picks the
 highest-valued source for each entry and rebuilds. Your configuration is
 live within about ten minutes.
