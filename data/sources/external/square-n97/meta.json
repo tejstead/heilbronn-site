@@ -1,5 +1,5 @@
 {
  "ref": "Computational search (discovery lab), github.com/NERD-NEH007/heilbronn-discovery-lab",
  "credit": "Ethan Hendren, December 2026",
- "note": "New configuration from computational search, seeded from the square n=96 entry by Henri Roeck; coordinates truncated toward zero to 30 decimals."
+ "note": "Improved configuration from computational search (+1.6726 % over the previous entry, which was seeded from a configuration by Henri Roeck). Coordinates are exact decimals."
 }

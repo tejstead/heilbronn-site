@@ -1,5 +1,5 @@
 {
-  "ref": "Heilbronn-Qwen-Lab size-rotation search, night of 2026-12-06 (run r2-n98, seed 93098, Intel Arc B580 dense screen)",
-  "credit": "Henri Roeck, December 2026",
-  "note": "Found by GPU dense-screen search with tunneling from elite reverse 63,74,97. Beats the current record by 0.0229%."
+ "ref": "Computational search (discovery lab), github.com/NERD-NEH007/heilbronn-discovery-lab",
+ "credit": "Ethan Hendren, December 2026",
+ "note": "New configuration from computational search, seeded from configurations on this site; it improves the previous square n=98 entry by Henri Roeck by 1.6636 %. Coordinates are exact decimals."
 }
