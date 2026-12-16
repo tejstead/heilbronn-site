@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; SLP polish, then the tie system (all near-minimal triangles equal) solved by Newton iteration in 57-digit arithmetic; coordinates truncated toward zero (32 decimals) and checked exactly inside the disk."
+ "ref": "Neighbor-record deletion transfer from Circle n=69 (December 2026) followed by trust-region disk SLP polish in double precision",
+ "credit": "Tommy, December 2026",
+ "note": "Found by deleting a tight vertex from the Circle n=69 record followed by trust-region sequential linear programming (SLP) polish in the unit disk; coordinates truncated toward zero to 30 decimals and verified exactly inside x^2 + y^2 <= 1."
 }
