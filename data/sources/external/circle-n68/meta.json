@@ -1,5 +1,5 @@
 {
- "ref": "Neighbor-record deletion transfer from Circle n=69 (December 2026) followed by trust-region disk SLP polish in double precision",
+ "ref": "Computer search, December 2026: four inner points deleted from the D12 Circle n=72 record, then an elite-pool ruin-and-recreate search (exact per-cell LP reinsertion + trust-region SLP), polished by mixed-precision KKT Newton",
  "credit": "Tommy, December 2026",
- "note": "Found by deleting a tight vertex from the Circle n=69 record followed by trust-region sequential linear programming (SLP) polish in the unit disk; coordinates truncated toward zero to 30 decimals and verified exactly inside x^2 + y^2 <= 1."
+ "note": "Started from the Circle n=72 record with four inner-ring points removed, improved by ruin-and-recreate moves that re-place points at the best position of their sign cell (exact LP) followed by trust-region sequential linear programming in the unit disk; polished to 100 digits with Newton's method on the 130 active triangles and 6 boundary contacts, then truncated toward zero to 30 decimals and verified exactly."
 }
