@@ -59,6 +59,9 @@ jobs:
             author=$(gh pr view "$pr" --repo "$REPO" --json author -q .author.login)
             trusted=""
             grep -vE '^\s*(#|$)' "$list" | grep -ixq -- "$author" && trusted=1
+            if [ "$(gh pr view "$pr" --repo "$REPO" --json isDraft -q .isDraft)" = true ]; then
+              echo "PR #$pr: draft — merges once marked ready and re-verified"; continue
+            fi
             head=$(gh pr view "$pr" --repo "$REPO" --json headRefOid -q .headRefOid)
             if [ "$head" != "$SHA" ]; then
               echo "PR #$pr: head moved since verification — the new run will handle it"; continue

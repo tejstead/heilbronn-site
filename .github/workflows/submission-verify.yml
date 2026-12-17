@@ -10,6 +10,8 @@ name: submission-verify
 # submission dirs changed it passes trivially and posts nothing.
 on:
   pull_request:
+    # ready_for_review: auto-merge skips drafts, so re-verify when one is ready
+    types: [opened, synchronize, reopened, ready_for_review]
 
 permissions:
   contents: read
