@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, November 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, November 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero."
+ "ref": "Yubin Kim (MIT Media Lab), https://ybkim95.github.io/ — convex-hull relaxation, Lowner-John enclosing ellipse affine transfer, and trust-region SLP",
+ "credit": "Yubin Kim (MIT Media Lab), December 2026",
+ "note": "Found by stress-weighted drop-2 neighbor-record transfer from convex n=90 (18-gon hull) followed by normalized convex-hull trust-region SLP polish in double precision (170 minimal ties, new 18-gon hull vs prior 21-gon; +0.2122% over prior record); coordinates truncated toward zero to 30 decimals."
 }

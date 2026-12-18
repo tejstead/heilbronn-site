@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; SLP polish, then the tie system (all near-minimal triangles equal) solved by Newton iteration in 57-digit arithmetic; coordinates truncated toward zero (32 decimals) and checked exactly inside the disk."
+ "ref": "Yubin Kim (MIT Media Lab), https://ybkim95.github.io/ — convex-hull relaxation, Lowner-John enclosing ellipse affine transfer, and trust-region SLP",
+ "credit": "Yubin Kim (MIT Media Lab), December 2026",
+ "note": "Found by exact Khachiyan Lowner-John minimum-area enclosing ellipse affine transfer from our new convex n=70 configuration into the unit disk followed by boundary-angle parameterized trust-region SLP polish (converging to exact D1 mirror symmetry with 132 minimal ties in 66 congruence classes, surpassing the prior C14 record by +0.5843%); coordinates truncated toward zero to 30 decimals."
 }

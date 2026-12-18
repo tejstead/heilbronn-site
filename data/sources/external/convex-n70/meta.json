@@ -1,5 +1,5 @@
 {
- "ref": "Computational search (discovery lab), github.com/NERD-NEH007/heilbronn-discovery-lab",
- "credit": "Ethan Hendren, December 2026",
- "note": "New configuration from computational search, seeded from configurations on this site; it improves the previous convex n=70 entry by Nathan Sudermann-Merx by 0.8051 %. Coordinates are exact decimals."
+ "ref": "Yubin Kim (MIT Media Lab), https://ybkim95.github.io/ — convex-hull relaxation, Lowner-John enclosing ellipse affine transfer, and trust-region SLP",
+ "credit": "Yubin Kim (MIT Media Lab), December 2026",
+ "note": "Found by stress-weighted drop-1 neighbor-record transfer from convex n=71 followed by normalized convex-hull trust-region SLP polish in double precision (136 minimal ties, new 24-gon hull vs prior 14-gon; +0.0593% over prior record); coordinates truncated toward zero to 30 decimals."
 }

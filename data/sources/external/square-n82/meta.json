@@ -1,5 +1,5 @@
 {
-  "ref": "AI-assisted numerical search for Henri Roeck, 27 November 2026, using the published 80-point square of Nathan Sudermann-Merx: https://math.tejstead.com/heilbronn/square/80/",
-  "credit": "Henri Roeck, November 2026",
-  "note": "Extended our new 81-point square with a point beyond its upper edge, refitted the hull to the square and refined all points by successive linear programming."
+ "ref": "AI-assisted numerical search for Henri Roeck, 27 November 2026, using the published 80-point square of Nathan Sudermann-Merx: https://math.tejstead.com/heilbronn/square/80/",
+ "credit": "Henri Roeck, November 2026",
+ "note": "Extended our new 81-point square with a point beyond its upper edge, refitted the hull to the square and refined all points by successive linear programming. Improved by Yubin Kim (MIT Media Lab), December 2026 (https://ybkim95.github.io/): stress-weighted drop-2 transfer from square n=84 followed by double-precision HiGHS trust-region SLP polish (+0.3633%, 153 minimal ties in 79 congruence classes); coordinates truncated toward zero to 30 decimals."
 }

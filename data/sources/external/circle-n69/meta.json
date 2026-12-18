@@ -1,5 +1,5 @@
 {
- "ref": "Computational search (discovery lab), github.com/NERD-NEH007/heilbronn-discovery-lab",
- "credit": "Ethan Hendren, December 2026",
- "note": "New configuration from computational search with exact verification; coordinates truncated toward zero to 30 decimals. Refined by Junsik Back, December 2026: one-point relocation search (multi-face random probing) followed by circle trust-region SLP polish; relative gain 8.080e-13; coordinates truncated toward zero to 30 decimals."
+ "ref": "Yubin Kim (MIT Media Lab), https://ybkim95.github.io/ — convex-hull relaxation, Lowner-John enclosing ellipse affine transfer, and trust-region SLP",
+ "credit": "Yubin Kim (MIT Media Lab), December 2026",
+ "note": "Found by neighbor-record transfer (drop-1 from our new D1-symmetric circle n=70, independently recovered by convex n=71 drop-2 plus exact Khachiyan Lowner-John minimum-area enclosing ellipse affine transfer) followed by boundary-angle parameterized trust-region SLP polish (123 minimal ties; +0.6773% over prior record); coordinates truncated toward zero to 30 decimals."
 }
