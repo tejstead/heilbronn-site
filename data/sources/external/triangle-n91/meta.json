@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero."
+ "ref": "Daniel Kim, AI-assisted search with OpenAI Codex, December 2026. Starting configuration by Nathan Sudermann-Merx, triangle n=91, tejstead/heilbronn-site@08527c41baf72805253b17ebe09096d3c70323ab.",
+ "credit": "Daniel Kim, December 2026",
+ "note": "The search repositioned one point using quadtree screening and used successive linear programming. A high precision residual correction preceded truncation to 30 decimals and exact verification over all triples."
 }

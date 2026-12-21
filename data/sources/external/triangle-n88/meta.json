@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, triangle n=88 (Nathan Sudermann-Merx).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "The search moved a point to a new grid site and explored nearby order types by perturbing tight triples in a beam search. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts."
+ "ref": "Daniel Kim, AI-assisted search with OpenAI Codex, December 2026. Starting configuration by Shuaizhi Cheng, triangle n=88, tejstead/heilbronn-site@08527c41baf72805253b17ebe09096d3c70323ab.",
+ "credit": "Daniel Kim, December 2026",
+ "note": "The search repositioned one point using quadtree screening and used successive linear programming. A high precision residual correction preceded truncation to 30 decimals and exact verification over all triples."
 }
