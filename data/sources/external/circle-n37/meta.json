@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search; SLP polish, then the tie system (all near-minimal triangles equal) solved by Newton iteration in 57-digit arithmetic; coordinates truncated toward zero (32 decimals) and checked exactly inside the disk."
+ "ref": "Primus automated search (Transformer Lab, https://lab.cloud), 23 December 2026: one point inserted into a 9-fold symmetric 36-point disk layout (itself not a record), then trust-region sequential linear programming",
+ "credit": "Michel de Messieres (Primus from Transformer Lab), December 2026",
+ "note": "The 36-point parent came from a search over dihedrally symmetric layouts that keeps several local optima per type; one point was added at one of the eight best insertion sites and the whole layout re-optimised without symmetry. The minimum over all 7,770 triples was checked in exact rational arithmetic by two separately written programs."
 }
