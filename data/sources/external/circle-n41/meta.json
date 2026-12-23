@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 23 December 2026: one point added to the published 40-point circle layout by Nathan Sudermann-Merx (December 2026), then annealed relocate/flip search with trust-region sequential linear programming",
- "credit": "Syed Faizyab Mujtaba, December 2026",
- "note": "Obtained from the published 40-point layout by Nathan Sudermann-Merx by adding one point and re-optimising. The minimum over all triples was checked in exact rational arithmetic; coordinates truncated toward zero to 32 decimals."
+ "ref": "Primus automated search (Transformer Lab, https://lab.cloud), 23 December 2026: one point inserted into a 10-fold symmetric 40-point disk layout (itself not a record), then trust-region sequential linear programming and basin hopping",
+ "credit": "Michel de Messieres (Primus from Transformer Lab), December 2026",
+ "note": "The 40-point parent came from a search over dihedrally symmetric layouts; one point was added at the best insertion site and the whole layout re-optimised. The minimum over all 10,660 triples was checked in exact rational arithmetic by two separately written programs."
 }
