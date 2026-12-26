@@ -361,6 +361,24 @@
    "id": "10.5281/zenodo.24704001",
    "url": "https://doi.org/10.5281/zenodo.24704001",
    "title": "E. Hendren, Small Heilbronn values across containers: bounds, configurations and equality, Zenodo (December 2026)"
+  },
+  "biosxdelirium-2026-circle15": {
+   "kind": "doi",
+   "id": "10.5281/zenodo.25626786",
+   "url": "https://doi.org/10.5281/zenodo.25626786",
+   "title": "BIOSxDELIRIUM lab, Fifteen points in a disk: the optimum in Heilbronn's triangle problem, proof, certificates and independent checker, archived in Records and proofs, Zenodo (December 2026)"
+  },
+  "biosxdelirium-2026-circle16": {
+   "kind": "doi",
+   "id": "10.5281/zenodo.25626786",
+   "url": "https://doi.org/10.5281/zenodo.25626786",
+   "title": "BIOSxDELIRIUM lab, Sixteen points in a disk: the optimum in Heilbronn's triangle problem, proof, certificates and independent checker, archived in Records and proofs, Zenodo (December 2026)"
+  },
+  "biosxdelirium-2026-square14": {
+   "kind": "doi",
+   "id": "10.5281/zenodo.25626786",
+   "url": "https://doi.org/10.5281/zenodo.25626786",
+   "title": "BIOSxDELIRIUM lab, Fourteen points in a square: the optimum in Heilbronn's triangle problem, proof and independent checkers, archived in Records and proofs, Zenodo (December 2026)"
   }
  },
  "by_config": {
@@ -413,6 +431,9 @@
    "chappell-2026-verification"
   ],
   "square/14": [
+   "biosxdelirium-2026-square14",
+   "chappell-2026-polygons",
+   "chappell-2026-verification",
    "repo-spiralulam",
    "chappell-2026-n14"
   ],
@@ -567,11 +588,17 @@
    "chappell-2026-verification"
   ],
   "circle/15": [
+   "biosxdelirium-2026-circle15",
+   "chappell-2026-cores",
+   "chappell-2026-verification",
    "friedman-circles",
    "mathworld-heilbronn",
    "yang-2026-disk"
   ],
   "circle/16": [
+   "biosxdelirium-2026-circle16",
+   "chappell-2026-cores",
+   "chappell-2026-verification",
    "friedman-circles",
    "mathworld-heilbronn",
    "yang-2026-disk"
@@ -631,7 +658,10 @@
   "circle/5": "hendren-2026-disk8",
   "circle/6": "hendren-2026-disk8",
   "circle/7": "hendren-2026-disk8",
-  "square/11": "correia-2026-square11"
+  "square/11": "correia-2026-square11",
+  "circle/15": "biosxdelirium-2026-circle15",
+  "circle/16": "biosxdelirium-2026-circle16",
+  "square/14": "biosxdelirium-2026-square14"
  },
  "numerical": {
   "square/9": "sudermann-merx-2026-square",
