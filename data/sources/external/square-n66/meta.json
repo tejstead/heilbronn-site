@@ -1,5 +1,5 @@
 {
-  "ref": "Mikołaj Kuśmierek (ORCID 0009-0005-5544-1772), December 2026. Orientation-flip SLP optimization from the square n=66 configuration of Yihao WANG (tejstead/heilbronn-site PR #1038, December 2026).",
-  "credit": "Mikołaj Kuśmierek, December 2026",
-  "note": "Starting from the square n=66 configuration by Yihao WANG (0.001354769570, 11 minimal ties), a balanced orientation flip on triple (13, 18, 46) followed by trust-region sequential linear programming (C# AVX2 Mehrotra IPM) raised the minimum triangle area to 0.001362093311408055176747906298 (+0.540589%, 126 minimal tied triangles out of 45760). Formally verified in pure-kernel Lean 4.37.1 (zero sorry, zero native_decide)."
+ "ref": "Automated search run, December 2026: search programs written by Grok 5; heuristic global search with local optimization, including searches seeded from this site's entries for nearby n",
+ "credit": "Grok 5 with Shengtong, December 2026",
+ "note": "Found by an automated search in which Grok 5 wrote the search programs. 124 minimal triangles are tied. The minimum over all triples was checked in exact rational arithmetic."
 }

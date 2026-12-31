@@ -1,5 +1,5 @@
 {
- "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, convex n=37 (Nathan Sudermann-Merx, Junsik Back).",
- "credit": "Shuaizhi Cheng, December 2026",
- "note": "The search obtained an intermediate convex configuration at n=37 by partial rebuilding (inspired by Sudermann-Merx and Stead, arXiv 2611.38364, Section 5.1) and changes of order type and added 1 point using a grid. Successive linear programming and high-precision refinement gave an improved configuration with a different distribution of line-side counts. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
+ "ref": "Automated search run, December 2026: search programs written by Grok 5; heuristic global search with local optimization, including searches seeded from this site's entries for nearby n",
+ "credit": "Grok 5 with Shengtong, December 2026",
+ "note": "Found by an automated search in which Grok 5 wrote the search programs. The minimum over all triples was checked in exact rational arithmetic."
 }

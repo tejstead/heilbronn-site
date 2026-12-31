@@ -1,5 +1,5 @@
 {
- "ref": "August Zonkjer, AI-assisted search campaign, December 2026",
- "credit": "August Zonkjer, December 2026",
- "note": "Found by an AI-assisted search directed by August Zonkjer; the code was written and run by Claude (Anthropic). The family starts from a 44-point arrangement with 11-fold rotational and no mirror symmetry; the symmetry was released and points were removed as needed, followed by ruin-and-recreate search, LP polishing and Newton iteration."
+ "ref": "Automated search run, December 2026: search programs written by Grok 5; heuristic global search with local optimization, including searches seeded from this site's entries for nearby n",
+ "credit": "Grok 5 with Shengtong, December 2026",
+ "note": "Found by an automated search in which Grok 5 wrote the search programs. 78 minimal triangles are tied. The minimum over all triples was checked in exact rational arithmetic."
 }

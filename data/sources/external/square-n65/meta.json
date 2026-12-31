@@ -1,5 +1,5 @@
 {
-  "ref": "Mikołaj Kuśmierek (ORCID 0009-0005-5544-1772), December 2026; https://github.com/kusmierekmikolaj-wq/heilbronn-square-n65-lean4",
-  "credit": "Mikołaj Kuśmierek, December 2026",
-  "note": "Starting from the square n=65 configuration by Nathan Sudermann-Merx (0.001381058935), two iterated single-triple orientation flips (triples (13, 18, 46) then (6, 10, 47)) followed by exact trust-region HiGHS SLP optimization raised the minimum triangle area to 0.001394916221702104959323374821 (+1.0034%). Independently formally verified in Lean 4.37.1."
+ "ref": "Automated search run, December 2026: search programs written by Grok 5; heuristic global search with local optimization, including searches seeded from this site's entries for nearby n",
+ "credit": "Grok 5 with Shengtong, December 2026",
+ "note": "Found by an automated search in which Grok 5 wrote the search programs. 119 minimal triangles are tied. The minimum over all triples was checked in exact rational arithmetic."
 }

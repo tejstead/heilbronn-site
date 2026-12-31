@@ -1,5 +1,5 @@
 {
- "ref": "Discovery lab computational search (SLP refinement with shift-insert growth ladders and symmetrization), coordinates polished to 1e-31 and certified as an exact local maximum in rational arithmetic; report dated 2026-11-10",
- "credit": "Ethan Hendren, November 2026",
- "note": "Found by growing smaller configurations with a collective shift-insert move, then averaging a near-symmetric 40 onto the diagonal mirror and re-optimizing; the 36-point load-bearing core is symmetric under both diagonals and 4 points are free rattlers. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
+ "ref": "Automated search run, December 2026: search programs written by Grok 5; heuristic global search with local optimization, including searches seeded from this site's entries for nearby n",
+ "credit": "Grok 5 with Shengtong, December 2026",
+ "note": "Found by an automated search in which Grok 5 wrote the search programs. 74 minimal triangles are tied. The minimum over all triples was checked in exact rational arithmetic."
 }

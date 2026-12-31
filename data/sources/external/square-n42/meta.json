@@ -1,5 +1,5 @@
 {
- "ref": "Ryzen numerical search, seed 3432061766260686061, trial 7795, projection parent=b2bb5a7505f3 target=7,19,26",
- "credit": "Henri Roeck, December 2026",
- "note": "Found by successive linear programming with point-set search moves in the unit square. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
+ "ref": "Automated search run, December 2026: search programs written by Grok 5; heuristic global search with local optimization, including searches seeded from this site's entries for nearby n",
+ "credit": "Grok 5 with Shengtong, December 2026",
+ "note": "Found by an automated search in which Grok 5 wrote the search programs. 78 minimal triangles are tied. The minimum over all triples was checked in exact rational arithmetic."
 }

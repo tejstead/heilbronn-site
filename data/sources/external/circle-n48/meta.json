@@ -1,5 +1,5 @@
 {
- "ref": "August Zonkjer, AI-assisted search campaign, December 2026",
- "credit": "August Zonkjer, December 2026",
- "note": "Found by an AI-assisted search directed by August Zonkjer; the code was written and run by Claude (Anthropic). The search alternates between the disk and the convex problem for the same and neighbouring numbers of points (affine map to the disk via the minimum enclosing ellipse), starting from our own configurations, with ruin-and-recreate search, LP polishing and Newton iteration."
+ "ref": "Automated search run, December 2026: search programs written by Grok 5; heuristic global search with local optimization, including searches seeded from this site's entries for nearby n",
+ "credit": "Grok 5 with Shengtong, December 2026",
+ "note": "Found by an automated search in which Grok 5 wrote the search programs. The minimum over all triples was checked in exact rational arithmetic."
 }

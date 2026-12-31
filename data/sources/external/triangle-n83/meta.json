@@ -1,5 +1,5 @@
 {
-  "ref": "Local search starting from Marc-Emmanuel Coupvent des Graviers's triangle n=83 entry (https://math.tejstead.com/heilbronn/triangle/83/), minimum normalized area 0.0008356491114041281809.",
-  "credit": "Yihao WANG, December 2026",
-  "note": "The search reversed the orientation of the triple (9, 14, 19) in source order (1-based), optimized the new arrangement with successive linear programs, and refined the active constraints in extended precision."
+ "ref": "Automated search run, December 2026: search programs written by Grok 5; heuristic global search with local optimization, including searches seeded from this site's entries for nearby n",
+ "credit": "Grok 5 with Shengtong, December 2026",
+ "note": "Found by an automated search in which Grok 5 wrote the search programs. 158 minimal triangles are tied. The minimum over all triples was checked in exact rational arithmetic."
 }

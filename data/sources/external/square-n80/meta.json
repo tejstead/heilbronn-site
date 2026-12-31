@@ -1,5 +1,5 @@
 {
- "ref": "Ryzen numerical search, seed 11896426294269304122, trial 289055, grid-insert donor=d59f721b6acf point=80 site=(0.0533333333333,0.0190476190476) step=10 projection parent=12f2713db2e9 target=17,29,78",
- "credit": "Henri Roeck, December 2026",
- "note": "A grid search ranked sites for an additional point by the area deficits of incident triangles. The search then refined the layout using successive linear programming. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
+ "ref": "Automated search run, December 2026: search programs written by Grok 5; heuristic global search with local optimization, including searches seeded from this site's entries for nearby n",
+ "credit": "Grok 5 with Shengtong, December 2026",
+ "note": "Found by an automated search in which Grok 5 wrote the search programs. 160 minimal triangles are tied. The minimum over all triples was checked in exact rational arithmetic."
 }
