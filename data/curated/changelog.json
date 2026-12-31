@@ -167,6 +167,10 @@
   {
    "date": "2026-08-21",
    "text": "coordinates replaced by Rhys Chappell's exact realization of Beyleveld's configuration; value identified as the smallest positive root of 320A³ + 768A² − 60A + 1 = 0.024303979620992… (github.com/rhyschappell/heilbronn-n14-exact, re-verified here)"
+  },
+  {
+   "date": "2026-12-25",
+   "text": "The configuration found by Mark Beyleveld is optimal and unique up to the symmetries of the square; the optimum is 0.024303979620992486748201957810015583…, the smallest positive root of 320A³ + 768A² − 60A + 1. Computer-assisted proof by the BIOSxDELIRIUM lab (with Claude Opus 5.6). The method and the search programs are Rhys Chappell's (Optimal Heilbronn configurations, December 2026), who also found the exact form; new are the inequalities of the square at every level of the search and separately written checkers that replay every excluded branch in integer arithmetic. AI-assisted; no human referee yet."
   }
  ],
  "square/26": [
@@ -483,6 +487,18 @@
   {
    "date": "2026-12-14",
    "text": "marked proven. Optimality follows from Gronchi and Longinetti (2008) and Yang and Zeng's seven-point bound for convex bodies (1995), a corollary written out by Ethan Hendren (November 2026). A literature search found no earlier published proof. Zeng and Chen (CASC 2019) may recall the disk cases, but its text was not checked."
+  }
+ ],
+ "circle/15": [
+  {
+   "date": "2026-12-24",
+   "text": "The configuration found by David Cantrell is optimal and unique up to disk symmetries; the optimum per unit area is 0.022294272317060829022267797253324108690886…. Computer-assisted proof by the BIOSxDELIRIUM lab (with Claude Opus 5.6). The method and the search program are Rhys Chappell's (Optimal Heilbronn configurations, December 2026); new are the inequalities of the disk at every level of the search, the exact treatment of the last three order types, and a separately written checker that replays every excluded branch in integer arithmetic. AI-assisted; no human referee yet."
+  }
+ ],
+ "circle/16": [
+  {
+   "date": "2026-12-25",
+   "text": "The configuration found by David Cantrell is optimal and unique up to disk symmetries; the optimum per unit area is 0.021051349300611132474999779438493829105433…. In the disk of radius one the least area agrees to 40 decimals with the positive root of 976x⁵ + 3776x⁴ + 476x³ + 452x² + 103x − 9. Computer-assisted proof by the BIOSxDELIRIUM lab (with Claude Opus 5.6). The method and the search program are Rhys Chappell's (Optimal Heilbronn configurations, December 2026); new are the inequalities of the disk at every level of the search, the exact treatment of the last order type, and a separately written checker that replays every excluded branch in integer arithmetic. AI-assisted; no human referee yet."
   }
  ]
 }

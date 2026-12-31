@@ -174,7 +174,10 @@
    "name": "Mark Beyleveld",
    "date": "August 2006"
   },
-  "proved": null,
+  "proved": {
+   "name": "BIOSxDELIRIUM lab",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": "Vertically and horizontally symmetric",
   "notes": []
@@ -1557,7 +1560,10 @@
    "name": "David Cantrell",
    "date": "2006–2007"
   },
-  "proved": null,
+  "proved": {
+   "name": "BIOSxDELIRIUM lab",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": null,
   "notes": [
@@ -1572,7 +1578,10 @@
    "name": "David Cantrell",
    "date": "2006–2007"
   },
-  "proved": null,
+  "proved": {
+   "name": "BIOSxDELIRIUM lab",
+   "date": "December 2026"
+  },
   "trivial": false,
   "symmetry": null,
   "notes": [
