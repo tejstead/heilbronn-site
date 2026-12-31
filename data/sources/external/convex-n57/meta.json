@@ -1,5 +1,5 @@
 {
- "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
- "credit": "Nathan Sudermann-Merx, December 2026",
- "note": "Found by ruin-and-recreate / basin-hopping search. The coordinates are the originally published layout refined to its local maximum by Newton iteration in high-precision arithmetic, written with 200 decimals and truncated toward zero."
+ "ref": "Automated search run, December 2026: search programs written by Grok 5; heuristic global search with local optimization, including searches seeded from this site's entries for nearby n",
+ "credit": "Grok 5 with Shengtong, December 2026",
+ "note": "Found by an automated search in which Grok 5 wrote the search programs. The minimum over all triples was checked in exact rational arithmetic."
 }

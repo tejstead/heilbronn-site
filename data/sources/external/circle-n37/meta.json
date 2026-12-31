@@ -1,5 +1,5 @@
 {
- "ref": "Primus automated search (Transformer Lab, https://lab.cloud), 23 December 2026: one point inserted into a 9-fold symmetric 36-point disk layout (itself not a record), then trust-region sequential linear programming",
- "credit": "Michel de Messieres (Primus from Transformer Lab), December 2026",
- "note": "The 36-point parent came from a search over dihedrally symmetric layouts that keeps several local optima per type; one point was added at one of the eight best insertion sites and the whole layout re-optimised without symmetry. The minimum over all 7,770 triples was checked in exact rational arithmetic by two separately written programs. Coordinates refined by Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
+ "ref": "Automated search run, December 2026: search programs written by Grok 5; heuristic global search with local optimization, including searches seeded from this site's entries for nearby n",
+ "credit": "Grok 5 with Shengtong, December 2026",
+ "note": "Found by an automated search in which Grok 5 wrote the search programs. The minimum over all triples was checked in exact rational arithmetic."
 }

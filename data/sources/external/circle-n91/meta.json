@@ -1,5 +1,5 @@
 {
- "ref": "Own search pipeline, run of 2026-12-28, with Claude Opus 5.6.",
- "credit": "Marc-Emmanuel Coupvent des Graviers, December 2026",
- "note": "Obtained by local search starting from the circle n=92 configuration of Marc-Emmanuel Coupvent des Graviers on this site (itself derived from the n=96 configuration of BIOSxDELIRIUM lab (with Claude Opus 5.6)), with 1 point removed. Coordinates given with 200 decimals; exact value checked in rational arithmetic."
+ "ref": "Automated search run, December 2026: search programs written by Grok 5; heuristic global search with local optimization, including searches seeded from this site's entries for nearby n",
+ "credit": "Grok 5 with Shengtong, December 2026",
+ "note": "Found by an automated search in which Grok 5 wrote the search programs. 166 minimal triangles are tied. The minimum over all triples was checked in exact rational arithmetic."
 }

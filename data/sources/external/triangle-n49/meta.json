@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 23 December 2026: points removed from the published 51-point triangle layout by Nathan Sudermann-Merx (December 2026) inside the symmetry group D3, then annealed relocate/flip search with trust-region sequential linear programming within that symmetry",
- "credit": "Syed Faizyab Mujtaba, December 2026",
- "note": "Reached from the published 51-point layout by Nathan Sudermann-Merx by searching nearby 49-point layouts with the triangle's full D3 symmetry. The minimum over all triples was checked in exact rational arithmetic; coordinates truncated toward zero to 32 decimals."
+ "ref": "Automated search run, December 2026: search programs written by Grok 5; heuristic global search with local optimization, including searches seeded from this site's entries for nearby n",
+ "credit": "Grok 5 with Shengtong, December 2026",
+ "note": "Found by an automated search in which Grok 5 wrote the search programs. 76 minimal triangles are tied. The minimum over all triples was checked in exact rational arithmetic."
 }

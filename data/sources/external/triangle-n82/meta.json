@@ -1,5 +1,5 @@
 {
-  "ref": "Starting layout by Marc-Emmanuel Coupvent des Graviers, triangle n=82, from https://github.com/tejstead/heilbronn-site/blob/a9d91a3c5bb738e171408596e47d7f0c35426c32/data/canonical/triangle/n82.json",
-  "credit": "Yihao WANG, December 2026",
-  "note": "The search reversed the orientation of triples (3, 18, 59), (6, 31, 59), (7, 22, 76) in the starting point order (one-based), optimized the new layout by successive linear programming and refined the binding equalities in extended precision."
+ "ref": "Automated search run, December 2026: search programs written by Grok 5; heuristic global search with local optimization, including searches seeded from this site's entries for nearby n",
+ "credit": "Grok 5 with Shengtong, December 2026",
+ "note": "Found by an automated search in which Grok 5 wrote the search programs. 157 minimal triangles are tied. The minimum over all triples was checked in exact rational arithmetic."
 }

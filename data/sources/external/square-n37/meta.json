@@ -1,5 +1,5 @@
 {
- "ref": "Discovery lab computational search; certified as a strict local maximum in exact/interval arithmetic. Paper, data and certificates: https://github.com/NERD-NEH007/heilbronn-discovery-lab",
- "credit": "Ethan Hendren, November 2026",
- "note": "Found by computational search (growth ladders, symmetrization, SLP refinement); coordinates are the certified polished optimum truncated toward zero to 30 decimals. Coordinates refined by Yihao WANG and Nathan Sudermann-Merx, December 2026: same arrangement, solved to its local maximum in high-precision arithmetic and written with 200 decimals, truncated toward zero."
+ "ref": "Automated search run, December 2026: search programs written by Grok 5; heuristic global search with local optimization, including searches seeded from this site's entries for nearby n",
+ "credit": "Grok 5 with Shengtong, December 2026",
+ "note": "Found by an automated search in which Grok 5 wrote the search programs. 66 minimal triangles are tied. The minimum over all triples was checked in exact rational arithmetic."
 }
